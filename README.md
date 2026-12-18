@@ -8,7 +8,7 @@
 
 ## 1. FPS 레벨 디자인
 
-### RELAY — FPS 화물 호위 전장 설계
+### FPS 화물 호위 전장 설계
 
 **Unreal Engine 5 · Level Design · Gameplay Ability System**
 
